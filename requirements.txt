@@ -1,0 +1,27 @@
+# ──────────────────────────────────────────────────────────────
+# Data Analyst Chatbot — Python Dependencies
+# ──────────────────────────────────────────────────────────────
+# Install all with:  pip install -r requirements.txt
+
+# Core web framework
+streamlit
+
+# Data manipulation (no pinned version = pip picks pre-built wheel)
+pandas
+numpy
+tabulate
+
+# Visualization
+plotly
+
+# LangChain ecosystem (for the AI agent)
+langchain
+langchain-openai
+langchain-experimental
+langchain-community
+
+# OpenAI (backend for LangChain)
+openai
+
+# Utilities
+python-dotenv
